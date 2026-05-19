@@ -1,0 +1,288 @@
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-effect {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary-container": "#1c1c18",
+                      "on-surface-variant": "#444748",
+                      "on-secondary-fixed-variant": "#574500",
+                      "secondary-fixed-dim": "#e9c349",
+                      "outline": "#747878",
+                      "surface-container": "#edeef0",
+                      "on-surface": "#1a1c1d",
+                      "on-secondary": "#ffffff",
+                      "on-background": "#1a1c1d",
+                      "primary-container": "#1c1b1b",
+                      "error-container": "#ffdad6",
+                      "surface-container-low": "#f3f3f5",
+                      "secondary-container": "#fed65b",
+                      "on-primary-container": "#858383",
+                      "error": "#ba1a1a",
+                      "surface-container-lowest": "#ffffff",
+                      "primary-fixed-dim": "#c8c6c5",
+                      "outline-variant": "#c4c7c7",
+                      "tertiary-fixed": "#e5e2db",
+                      "on-error-container": "#93000a",
+                      "background": "#f9f9fb",
+                      "on-primary-fixed": "#1c1b1b",
+                      "inverse-on-surface": "#f0f0f2",
+                      "on-primary": "#ffffff",
+                      "surface-bright": "#f9f9fb",
+                      "surface-variant": "#e2e2e4",
+                      "on-error": "#ffffff",
+                      "inverse-primary": "#c8c6c5",
+                      "secondary": "#735c00",
+                      "primary": "#000000",
+                      "surface": "#f9f9fb",
+                      "on-primary-fixed-variant": "#474646",
+                      "surface-container-high": "#e8e8ea",
+                      "on-tertiary": "#ffffff",
+                      "inverse-surface": "#2f3132",
+                      "surface-container-highest": "#e2e2e4",
+                      "secondary-fixed": "#ffe088",
+                      "on-tertiary-fixed": "#1c1c18",
+                      "on-tertiary-fixed-variant": "#474742",
+                      "tertiary-fixed-dim": "#c9c6c0",
+                      "surface-tint": "#5f5e5e",
+                      "on-tertiary-container": "#85847e",
+                      "primary-fixed": "#e5e2e1",
+                      "on-secondary-fixed": "#241a00",
+                      "on-secondary-container": "#745c00",
+                      "tertiary": "#000000",
+                      "surface-dim": "#d9dadc"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "gutter": "24px",
+                      "margin-mobile": "24px",
+                      "container-max": "1280px",
+                      "unit": "8px",
+                      "margin-desktop": "64px",
+                      "section-gap": "120px"
+              },
+              "fontFamily": {
+                      "headline-md": ["Plus Jakarta Sans"],
+                      "display-lg": ["Plus Jakarta Sans"],
+                      "headline-lg-mobile": ["Plus Jakarta Sans"],
+                      "body-lg": ["Inter"],
+                      "headline-lg": ["Plus Jakarta Sans"],
+                      "label-md": ["Inter"],
+                      "body-md": ["Inter"]
+              },
+              "fontSize": {
+                      "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                      "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                      "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "headline-lg": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                      "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                      "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+      </script>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopNavBar -->
+<header class="bg-surface/90 dark:bg-surface/90 backdrop-blur-md shadow-sm dark:shadow-none docked full-width top-0 sticky z-50">
+<nav class="flex justify-between items-center w-full px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md font-semibold text-primary dark:text-on-primary tracking-tight">
+                Aiswarya Ceramics
+            </div>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-body-md text-label-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary transition-colors hover:scale-105 transition-transform duration-300" href="index.html">Home</a>
+<a class="font-body-md text-label-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary transition-colors hover:scale-105 transition-transform duration-300" href="about.html">About Us</a>
+<a class="font-body-md text-label-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary transition-colors hover:scale-105 transition-transform duration-300" href="projects.html">Projects</a>
+<a class="font-body-md text-label-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary transition-colors hover:scale-105 transition-transform duration-300" href="gallery.html">Gallery</a>
+<a class="font-body-md text-label-md text-primary dark:text-secondary-fixed border-b-2 border-primary pb-1 hover:scale-105 transition-transform duration-300" href="contact.html">Contact</a>
+</div>
+<a href="contact.html" class="bg-primary text-on-primary px-6 py-2.5 rounded-lg font-label-md hover:scale-105 transition-transform active:scale-98 inline-block">
+    Visit Showroom
+</a>
+</nav>
+</header>
+<main>
+<!-- Contact Hero Section -->
+<section class="relative pt-24 pb-16 px-margin-desktop max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row gap-gutter">
+<div class="flex-1">
+<span class="text-secondary font-label-md tracking-widest uppercase mb-4 block">Get in Touch</span>
+<h1 class="font-display-lg text-display-lg mb-6 max-w-xl">We’re here to help you build your dream home.</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg">Visit our flagship showroom in Vennikulam to experience the tactile beauty of premium ceramics and global sanitaryware.</p>
+</div>
+</div>
+</section>
+<!-- Main Interaction Area -->
+<section class="px-margin-desktop max-w-container-max mx-auto mb-section-gap">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Inquiry Form - Bento Style Column -->
+<div class="lg:col-span-7 bg-surface-container-lowest rounded-xl p-10 shadow-[0px_4px_20px_rgba(26,28,29,0.04)]">
+<h2 class="font-headline-lg text-headline-lg mb-8">Send an Inquiry</h2>
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="flex flex-col">
+<label class="font-label-md text-label-md text-on-surface-variant mb-2">Full Name</label>
+<input class="bg-transparent border border-outline-variant rounded-lg p-3 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary/20 transition-all" placeholder="John Doe" type="text"/>
+</div>
+<div class="flex flex-col">
+<label class="font-label-md text-label-md text-on-surface-variant mb-2">Phone Number</label>
+<input class="bg-transparent border border-outline-variant rounded-lg p-3 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary/20 transition-all" placeholder="+91 85906 34529" type="tel"/>
+</div>
+</div>
+<div class="flex flex-col">
+<label class="font-label-md text-label-md text-on-surface-variant mb-2">Subject</label>
+<select class="bg-transparent border border-outline-variant rounded-lg p-3 focus:outline-none focus:border-primary transition-all">
+<option>Product Inquiry</option>
+<option>Project Consultation</option>
+<option>After Sales Support</option>
+<option>Others</option>
+</select>
+</div>
+<div class="flex flex-col">
+<label class="font-label-md text-label-md text-on-surface-variant mb-2">Message</label>
+<textarea class="bg-transparent border border-outline-variant rounded-lg p-3 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary/20 transition-all" placeholder="Tell us about your requirements..." rows="4"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary font-label-md py-4 rounded-lg hover:scale-[1.01] transition-transform shadow-lg">
+                            Send Inquiry
+                        </button>
+</form>
+</div>
+<!-- Contact Info & CTA Column -->
+<div class="lg:col-span-5 space-y-6">
+<!-- Quick CTAs -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<a class="bg-surface-container-high p-6 rounded-xl flex flex-col items-center justify-center text-center gap-3 hover:translate-y-[-4px] transition-transform border border-transparent hover:border-outline-variant" href="tel:8590634529">
+<span class="material-symbols-outlined text-primary text-3xl">call</span>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant">Call Now</p>
+<p class="font-headline-md text-[18px] font-bold">85906 34529</p>
+</div>
+</a>
+<a class="bg-[#25D366]/10 p-6 rounded-xl flex flex-col items-center justify-center text-center gap-3 hover:translate-y-[-4px] transition-transform border border-transparent hover:border-[#25D366]" href="https://wa.me/918590634529">
+<span class="material-symbols-outlined text-[#128C7E] text-3xl">chat</span>
+<div>
+<p class="font-label-md text-label-md text-[#128C7E]">WhatsApp Us</p>
+<p class="font-headline-md text-[18px] font-bold">Connect Instantly</p>
+</div>
+</a>
+</div>
+<!-- Showroom Details -->
+<div class="bg-surface-container rounded-xl p-8 space-y-8">
+<div>
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<h3 class="font-headline-md text-headline-md">Showroom Location</h3>
+</div>
+<p class="font-body-md text-on-surface-variant">
+                                Aiswarya Ceramics &amp; Sanitaryware<br/>
+                                Paduthodu, Vennikulam<br/>
+                                Pathanamthitta District, Kerala 689544
+                            </p>
+</div>
+<div>
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-primary">schedule</span>
+<h3 class="font-headline-md text-headline-md">Opening Hours</h3>
+</div>
+<ul class="space-y-2 font-body-md text-on-surface-variant">
+<li class="flex justify-between"><span>Mon - Sat:</span> <span class="font-bold text-on-surface">9:00 AM - 7:00 PM</span></li>
+<li class="flex justify-between"><span>Sunday:</span> <span class="font-bold text-on-surface">Closed</span></li>
+</ul>
+</div>
+</div>
+<!-- Google Map Placeholder -->
+<div class="relative w-full h-64 bg-surface-container-highest rounded-xl overflow-hidden group">
+<img class="w-full h-full object-cover opacity-60 grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700" data-alt="A clean, minimalist map visualization of the Pathanamthitta region in Kerala, featuring soft neutral tones and subtle gold pin indicators for the Aiswarya Ceramics showroom location. The aesthetic is modern and high-end, utilizing high-key lighting and a sophisticated palette of studio whites and warm greys, keeping with a luxury heritage brand identity." data-location="Vennikulam" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeheIJlblyFVpBm2pJPjLNZznmLsZ6dcdO77dc-NjXbxUE2_jC6RQte13_6kmqRxhy_lQaXhhBm4KcKxrEb4klliK019XIQ2UnP01eq-_eUC9UVmmbNoAd2SQtS_NucuLgSc7GhhOz5JhK-thDe3OfOhwfGq7cYbYmexngxYLRDSyBQZSvlkMR0Meb3YUEGFtzbEjrua943-py6Md4v7OO99bdHPT0rDvu6eYiAJ4JVxQbJTtU9xqqAQJRIEQueV8_andQvy9SlPs"/>
+<div class="absolute inset-0 flex flex-col items-center justify-center bg-primary/10 glass-effect">
+<span class="material-symbols-outlined text-4xl text-primary mb-2">map</span>
+<span class="font-label-md text-primary font-bold">View on Google Maps</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Legacy Banner -->
+<section class="bg-tertiary-container text-tertiary-fixed py-20 px-margin-desktop">
+<div class="max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="text-center md:text-left">
+<h2 class="font-headline-lg text-headline-lg text-tertiary-fixed mb-2">A Legacy of Quality Since 1997</h2>
+<p class="font-body-md text-on-tertiary-container">Trusted by thousands of families in Pathanamthitta and beyond.</p>
+</div>
+<div class="flex gap-4">
+<div class="px-8 py-4 border border-tertiary-fixed-dim rounded-lg text-center">
+<p class="font-display-lg text-[32px] text-secondary-fixed-dim mb-0">30+</p>
+<p class="font-label-md text-label-md uppercase opacity-60">Years of Trust</p>
+</div>
+<div class="px-8 py-4 border border-tertiary-fixed-dim rounded-lg text-center">
+<p class="font-display-lg text-[32px] text-secondary-fixed-dim mb-0">1 Lakh+</p>
+<p class="font-label-md text-label-md uppercase opacity-60">Homes Built</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container dark:bg-tertiary-container">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-section-gap max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-1">
+<div class="font-headline-md text-headline-md text-primary dark:text-on-tertiary-fixed mb-6">Aiswarya Ceramics</div>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-fixed-variant mb-8">Your destination for premium tiles, sanitaryware, and building dreams since 1997.</p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary cursor-pointer hover:scale-110 transition-transform">social_leaderboard</span>
+<span class="material-symbols-outlined text-primary cursor-pointer hover:scale-110 transition-transform">public</span>
+</div>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-primary mb-6 uppercase tracking-wider">Quick Links</h4>
+<ul class="space-y-4">
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-primary hover:translate-x-1 transition-transform duration-200 block" href="#">Home</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-primary hover:translate-x-1 transition-transform duration-200 block" href="#">About Us</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-primary hover:translate-x-1 transition-transform duration-200 block" href="#">Products</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-primary hover:translate-x-1 transition-transform duration-200 block" href="#">Projects</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-primary mb-6 uppercase tracking-wider">Support</h4>
+<ul class="space-y-4">
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-primary hover:translate-x-1 transition-transform duration-200 block" href="#">Gallery</a></li>
+<li><a class="font-body-md text-body-md text-secondary dark:text-secondary-fixed-dim font-bold hover:translate-x-1 transition-transform duration-200 block" href="#">Contact</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-primary hover:translate-x-1 transition-transform duration-200 block" href="#">WhatsApp Us</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-primary hover:translate-x-1 transition-transform duration-200 block" href="#">Call Now</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-primary mb-6 uppercase tracking-wider">Contact</h4>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-fixed-variant mb-4"> Vennikulam<br/>Pathanamthitta District, Kerala</p>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-fixed-variant">Phone: +91 85906 34529</p>
+</div>
+</div>
+<div class="px-margin-desktop py-8 border-t border-outline-variant/30 max-w-container-max mx-auto">
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-fixed-variant text-center opacity-70">
+                © 2024 Aiswarya Ceramics. Established 1997. Vennikulam.
+            </p>
+</div>
+</footer>
+</body></html>

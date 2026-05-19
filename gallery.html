@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gallery | Aiswarya Ceramics</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Inter:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-container": "#1c1c18",
+                    "on-surface-variant": "#444748",
+                    "on-secondary-fixed-variant": "#574500",
+                    "secondary-fixed-dim": "#e9c349",
+                    "outline": "#747878",
+                    "surface-container": "#edeef0",
+                    "on-surface": "#1a1c1d",
+                    "on-secondary": "#ffffff",
+                    "on-background": "#1a1c1d",
+                    "primary-container": "#1c1b1b",
+                    "error-container": "#ffdad6",
+                    "surface-container-low": "#f3f3f5",
+                    "secondary-container": "#fed65b",
+                    "on-primary-container": "#858383",
+                    "error": "#ba1a1a",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed-dim": "#c8c6c5",
+                    "outline-variant": "#c4c7c7",
+                    "tertiary-fixed": "#e5e2db",
+                    "on-error-container": "#93000a",
+                    "background": "#f9f9fb",
+                    "on-primary-fixed": "#1c1b1b",
+                    "inverse-on-surface": "#f0f0f2",
+                    "on-primary": "#ffffff",
+                    "surface-bright": "#f9f9fb",
+                    "surface-variant": "#e2e2e4",
+                    "on-error": "#ffffff",
+                    "inverse-primary": "#c8c6c5",
+                    "secondary": "#735c00",
+                    "primary": "#000000",
+                    "surface": "#f9f9fb",
+                    "on-primary-fixed-variant": "#474646",
+                    "surface-container-high": "#e8e8ea",
+                    "on-tertiary": "#ffffff",
+                    "inverse-surface": "#2f3132",
+                    "surface-container-highest": "#e2e2e4",
+                    "secondary-fixed": "#ffe088",
+                    "on-tertiary-fixed": "#1c1c18",
+                    "on-tertiary-fixed-variant": "#474742",
+                    "tertiary-fixed-dim": "#c9c6c0",
+                    "surface-tint": "#5f5e5e",
+                    "on-tertiary-container": "#85847e",
+                    "primary-fixed": "#e5e21",
+                    "on-secondary-fixed": "#241a00",
+                    "on-secondary-container": "#745c00",
+                    "tertiary": "#000000",
+                    "surface-dim": "#d9dadc"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "margin-mobile": "24px",
+                    "container-max": "1280px",
+                    "unit": "8px",
+                    "margin-desktop": "64px",
+                    "section-gap": "120px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Plus Jakarta Sans"],
+                    "display-lg": ["Plus Jakarta Sans"],
+                    "headline-lg-mobile": ["Plus Jakarta Sans"],
+                    "body-lg": ["Inter"],
+                    "headline-lg": ["Plus Jakarta Sans"],
+                    "label-md": ["Inter"],
+                    "body-md": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .masonry-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            grid-auto-rows: 200px;
+            gap: 24px;
+        }
+        .masonry-item-tall { grid-row: span 3; }
+        .masonry-item-wide { grid-column: span 2; grid-row: span 2; }
+        .masonry-item-square { grid-row: span 2; }
+        
+        @media (max-width: 768px) {
+            .masonry-item-wide { grid-column: span 1; }
+        }
+
+        .glass-header {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopNavBar -->
+<header class="bg-surface/90 dark:bg-surface/90 glass-header flex justify-between items-center w-full px-margin-desktop py-4 max-w-container-max mx-auto docked full-width top-0 sticky z-50 shadow-sm dark:shadow-none">
+<div class="font-headline-md text-headline-md font-semibold text-primary dark:text-on-primary tracking-tight">
+            Aiswarya Ceramics
+        </div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-body-md text-label-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary transition-colors hover:scale-105 transition-transform duration-300" href="index.html">Home</a>
+<a class="font-body-md text-label-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary transition-colors hover:scale-105 transition-transform duration-300" href="about.html">About Us</a>
+<a class="font-body-md text-label-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary transition-colors hover:scale-105 transition-transform duration-300" href="projects.html">Projects</a>
+<a class="font-body-md text-label-md text-primary dark:text-secondary-fixed border-b-2 border-primary pb-1 hover:scale-105 transition-transform duration-300" href="gallery.html">Gallery</a>
+<a class="font-body-md text-label-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary transition-colors hover:scale-105 transition-transform duration-300" href="contact.html">Contact</a>
+</nav>
+<button class="bg-primary text-on-primary px-6 py-2.5 rounded-lg font-label-md text-label-md hover:scale-105 active:scale-98 transition-all">
+            Visit Showroom
+        </button>
+</header>
+<main class="max-w-container-max mx-auto px-margin-desktop">
+<!-- Hero Section -->
+<section class="py-section-gap">
+<div class="max-w-3xl">
+<span class="font-label-md text-label-md text-secondary uppercase tracking-widest mb-4 block">Visual Legacy</span>
+<h1 class="font-display-lg text-display-lg mb-8 text-primary">A Gallery of Curated Surfaces</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                    Explore our portfolio of high-end ceramic installations, architectural marble finishes, and modern bathroom aesthetics. Each image reflects our commitment to quality since 1997.
+                </p>
+</div>
+</section>
+<!-- Masonry Gallery -->
+<section class="masonry-grid mb-section-gap">
+<!-- Item 1: Wide Interior -->
+<div class="masonry-item-wide relative group overflow-hidden rounded-xl bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A grand minimalist living room featuring large-format white marble tiles with subtle grey veining. The space is filled with bright, natural light from floor-to-ceiling windows, casting soft reflections on the polished surface. The aesthetic is clean and luxurious, maintaining a monochrome palette of whites and soft greys with architectural charcoal accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAN6GmgPHLVOIqmennB2OqF2djO8b9lxcKMPPK6fZBFZJnDp8mgzwYWw2EZ2zf-en5XaGb0hX33QcyNwSTfV5MVHyFPkOmu1RmV6qGRXnEwvWy5KQLfbq6Cdd6Ggu8HNwoTsMMwxfDUpTu5tQgZcdhw0V2Q1BM1HoIZ72bApFSi8WSWpZWgsgWRyxTcqhNq-McYpl72dlirJRtCgqICzC5LoeYEadihz8fUtAv_3kAiXYRPYzcAZB_muEevx94J4eE9v8Hi6B_Sp5k"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-8">
+<p class="text-white font-headline-md text-headline-md mb-1">Modern Minimalist Living</p>
+<p class="text-white/80 font-label-md text-label-md uppercase tracking-wider">Premium Italian Marble</p>
+</div>
+</div>
+<!-- Item 2: Tall Texture -->
+<div class="masonry-item-tall relative group overflow-hidden rounded-xl bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A detailed vertical close-up of textured slate-grey ceramic tiles arranged in a contemporary staggered pattern. Soft side-lighting emphasizes the tactile ridges and matte finish of the material. The mood is sophisticated and architectural, focusing on the precision of the installation and the raw beauty of the ceramic texture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZ4jIzbNF7GillAFvW7vBDMEZ7ngTrpovWxvmTOOd9VewzOkK8eyQ7XJY8ofVXu2f5pj_Jvg3Sdnxv-SyXOkDlqpIbRQjJN3Zar1qo8ZZQzRY1RIqrHwStGkmCh3G4NfEs_x0ZNptOWJnYWheWXdzX3ODdOgLE5sU05_B1fFIR7ZHXMPajZeKSHrxCflAt1MnYGJbC4jWawrRc1hDLN-sFyMB6GwdVBt-l5IF2W49kgEN4mL2A1zdyLF8TMx9tYdZlSnSTFJbTp90"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-8">
+<p class="text-white font-headline-md text-headline-md mb-1">Textural Depth</p>
+<p class="text-white/80 font-label-md text-label-md uppercase tracking-wider">Architectural Slate</p>
+</div>
+</div>
+<!-- Item 3: Square Bathroom -->
+<div class="masonry-item-square relative group overflow-hidden rounded-xl bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A luxurious modern bathroom featuring a high-contrast design with charcoal grey porcelain tiles on the walls and gold-toned brass fixtures. A minimalist white bathtub sits on a platform. The lighting is moody and focused, creating a spa-like atmosphere that emphasizes the calm luxury and high-end materials used in the ceramic surfaces." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1rbRT3mPT_DCuRIwWv1-YOHuAxYEb0Qq3jflOx7cjJpR1DgIq2bcLK5l_4A3aKOntEbd0Cd6bj19V69KRUI9Gv12JP8aggbysJLpGdoL4sacpvze5jKzTSQ1SALb76ZnvSJcxlbNb7z6Lsqwao9E3dpeT2abBpeR5eGLFjowAGwdo_GGZn6icGmNDpXNWBJe-c19PERhrnNEQ74jqbz6YEZTdrU7FyWykI9GKYf0ULDPUmKq-JN2Q_aoW1ZGHZks4ek3AytiLa_I"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-8">
+<p class="text-white font-headline-md text-headline-md mb-1">Spa Retreat</p>
+<p class="text-white/80 font-label-md text-label-md uppercase tracking-wider">Antracite Series</p>
+</div>
+</div>
+<!-- Item 4: Showroom Display -->
+<div class="masonry-item-square relative group overflow-hidden rounded-xl bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="An elegant showroom display featuring a library of ceramic tile samples in varying shades of champagne gold, warm beige, and soft charcoal. The display is illuminated by warm, integrated LED strip lighting that highlights the subtle glint of the metallic finishes. The environment is clean, orderly, and highly sophisticated, reflecting a legacy of quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9ImS7ZU0MpKI5piAQFMQrWqAStg9lIzdtxp-AdqF7RpTIrxUV19dAiIv-Z4NZRnzJnqLwOPqHOYzcqvfeWeFTbty-QEPnht8kxLtH1hCGWPAg37Ky9rm_FQ1RuV0nrx73c3NBQTpPnIrY-2lQnVwbSFhfA990NptfSxoX4RLGhDZqbgGH_UIDZoRkRGCDqC6psCJNdPWJlBXcPK3p4TAnVVzWXBruxG_qSBPKhnxgvBNxJ1cDBACWBsYEkpWste5NGFSvgYcYg1k"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-8">
+<p class="text-white font-headline-md text-headline-md mb-1">Curated Library</p>
+<p class="text-white/80 font-label-md text-label-md uppercase tracking-wider">Showroom Exclusive</p>
+</div>
+</div>
+<!-- Item 5: Wide Kitchen -->
+<div class="masonry-item-wide relative group overflow-hidden rounded-xl bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A modern kitchen interior showing a seamless backsplash of large-format marble-look porcelain. The clean white surface with elegant grey veining contrasts beautifully against minimalist black cabinetry. The lighting is bright and airy, creating a functional yet ultra-luxurious culinary space that showcases architectural ceramics as a design centerpiece." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgwcuCWIpjRnSRCoj3NdFUm1sJa0cywXYOUwE2g4THz8KgQrwsnGw1imH-UwLmVGKiYllcBelvwuoOK9YsC-mVf3lOCjABK9EsWJzZGwWqPTdONTm6E4I2CJ2jt5VfKNlqQJqXBxpUvZoVvqp2AXjU7D_zOCd3uDON4UQPjVy-3LpHPqyHd7UiW52BR-DTG2YjIkOlpDthAawfc8j8VSHzyQD5X2yV0FIv1KFlNU3qf7GYo_7xiW2PPPaRArbIti9tfFalLrT11Go"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-8">
+<p class="text-white font-headline-md text-headline-md mb-1">Culinary Elegance</p>
+<p class="text-white/80 font-label-md text-label-md uppercase tracking-wider">Kitchen Backsplash</p>
+</div>
+</div>
+<!-- Item 6: Tall Pattern -->
+<div class="masonry-item-tall relative group overflow-hidden rounded-xl bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A vertical shot showcasing a heritage-inspired tile pattern with intricate geometric motifs in shades of charcoal and soft ochre. The layout is perfectly symmetrical, reflecting Kerala's architectural influence combined with modern ceramic precision. The finish is a matte, tactile surface that feels both historic and contemporary in a bright showroom setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLc8b4x74bt7U3P7YLbLU8K66ytPBFZMktoI9cSz-Y3bBUk4UnFRlcfMYlz4SbZ-4viFMfb2_cXOKbhQK5kaywsLPKOBnBk2j9pzz_rIA6gWOGoF4PNoJFi93LC7YyHX0jV-aLefFMnCR11nCsJjkCkFc5LjU-h0Pom_LbVcycCTKcJW7BjwO0u5K6cY4XlgpKSVKWjIaWSJEvmRFfW7yPGfxb9xIuQkrjG_i0FmWgI0VEMc6XjDG-Sqteqyj28iLkdKZk4G723es"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-8">
+<p class="text-white font-headline-md text-headline-md mb-1">Heritage Motifs</p>
+<p class="text-white/80 font-label-md text-label-md uppercase tracking-wider">Classic Kerala Series</p>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="bg-surface-container-high rounded-3xl p-16 mb-section-gap relative overflow-hidden">
+<div class="relative z-10 max-w-2xl">
+<h2 class="font-headline-lg text-headline-lg mb-6">See the Quality in Person</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 leading-relaxed">
+                    While our digital gallery captures the beauty, the tactile quality of our tiles must be experienced. Visit our flagship showroom in Vennikulam to consult with our experts.
+                </p>
+<div class="flex gap-4">
+<a href="https://maps.app.goo.gl/r8kBrrn1ybpX8ui36"
+   target="_blank"
+   class="bg-primary text-on-primary px-8 py-4 rounded-lg font-label-md text-label-md hover:scale-105 transition-transform inline-block">
+    Get Directions
+</a>
+<a href="contact.html"
+   class="border border-primary text-primary px-8 py-4 rounded-lg font-label-md text-label-md hover:bg-surface-container transition-colors inline-block">
+    Contact Sales
+</a>
+</div>
+</div>
+<div class="absolute right-0 top-0 w-1/3 h-full hidden lg:block">
+<img class="w-full h-full object-cover grayscale opacity-20" data-alt="An expansive, architecturally designed ceramic showroom with high ceilings and wide aisles. Large display panels showcase a variety of textures from polished marble to rustic stone finishes. The environment is bathed in clean, bright light, highlighting the luxury and family legacy of the Aiswarya Ceramics brand in a minimalist setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIHc0X8ygQKrmgwemTWgUx7qEPcPI95Bk8wJ_xxYmeQ67b8rKWggWLVF8CEWpXoROkH-h5aj0VSphdai28xAZdWiFnANJ5e-39UoXAwNN-dRYctFh2hMMSNKbVO6AADrezULRb4pqFhq_cJRUVuJABZjcXQZN56dZZWTpsFy5lRl-gQIE6fI7llFndNTOYxLd1jB1vwR8D6tyMmTJgmUGuFrVs5101tGIV8gfdj89I5rvQMlcEsui_a3SFzJ0HrH1kPAohhdR1pMo"/>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container dark:bg-tertiary-container full-width">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-section-gap max-w-container-max mx-auto">
+<div class="flex flex-col gap-6">
+<div class="font-headline-md text-headline-md text-primary dark:text-on-tertiary-fixed">Aiswarya Ceramics</div>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-fixed-variant">
+                    Curating luxury surfaces since 1997. Built on a legacy of trust and architectural excellence.
+                </p>
+</div>
+<div>
+<h4 class="font-label-md text-label-md mb-6 uppercase tracking-widest text-primary dark:text-on-tertiary-fixed">Navigation</h4>
+<ul class="flex flex-col gap-4">
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-primary hover:translate-x-1 transition-transform duration-200 block" href="#">Home</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-primary hover:translate-x-1 transition-transform duration-200 block" href="#">About Us</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-primary hover:translate-x-1 transition-transform duration-200 block" href="#">Products</a></li>
+<li><a class="font-body-md text-body-md text-secondary dark:text-secondary-fixed-dim font-bold hover:translate-x-1 transition-transform duration-200 block" href="#">Gallery</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-label-md mb-6 uppercase tracking-widest text-primary dark:text-on-tertiary-fixed">Contact</h4>
+<ul class="flex flex-col gap-4">
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-primary hover:translate-x-1 transition-transform duration-200 block" href="#">WhatsApp Us</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-primary hover:translate-x-1 transition-transform duration-200 block" href="#">Call Now</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-primary hover:translate-x-1 transition-transform duration-200 block" href="#">Find Store</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-label-md mb-6 uppercase tracking-widest text-primary dark:text-on-tertiary-fixed">Legacy</h4>
+<div class="flex flex-col gap-4">
+<span class="flex items-center gap-2 text-secondary font-semibold">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">verified</span>
+                        Est. 1997
+                    </span>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-fixed-variant">Vennikulam, Kerala.</p>
+</div>
+</div>
+</div>
+<div class="border-t border-outline-variant/30 px-margin-desktop py-8 max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-fixed-variant">© 2024 Aiswarya Ceramics. Established 1997. , Vennikulam.</p>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-on-surface-variant hover:text-primary cursor-pointer transition-colors">social_leaderboard</span>
+<span class="material-symbols-outlined text-on-surface-variant hover:text-primary cursor-pointer transition-colors">photo_camera</span>
+<span class="material-symbols-outlined text-on-surface-variant hover:text-primary cursor-pointer transition-colors">share</span>
+</div>
+</div>
+</footer>
+</body></html>
